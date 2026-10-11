@@ -19,6 +19,7 @@ I’m continuously improving my skills in Artificial Intelligence, Machine Learn
 - Artificial Intelligence & GenAI
 - Machine Learning concepts and optimization
 - Backend architecture and scalable systems
+- Databases 
 
 ---
 
