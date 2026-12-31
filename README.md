@@ -1,143 +1,34 @@
-
-<div align="center">
-
-<!-- HEADER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Virendra+Mudigonda;Python+Developer+%7C+AI+%26+Data+Engineering;Building+Ideas+Into+Reality" />
-
-<br/>
-
-<a href="https://github.com/virubot">
-  <img src="https://img.shields.io/badge/GitHub-virubot-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/viren-mudigonda/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</div>
-
----
-
-<!-- ABOUT -->
-
-## > ABOUT ME
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Virendra Mudigonda"
-        self.role = "IT Engineering Student"
-        self.languages = ["Python", "Java", "C", "C++"]
-        self.interests = [
-            "Data Engineering",
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Generative AI"
-        ]
-        self.currently_learning = ["SQL", "Apache Spark", "AWS"]
-
-    def say_hi(self):
-        print("Thanks for visiting my profile!")
-
-me = Developer()
-me.say_hi()
-```
-
----
-
-## > TECH STACK
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,mongodb,git,github,aws,docker&perline=5"/>
-
+<p>
+  <a href="https://www.linkedin.com/in/viren-mudigonda/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=virubot&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188653678%3Fu%3D667b30f7f78871ce283737607ca2cf2493b267c6%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=virubot&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188653678%3Fu%3D667b30f7f78871ce283737607ca2cf2493b267c6%26v%3D4&amp;mode=light" alt="virubot — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<p align="center">
-
-**Data Engineering**
-
-ETL • SQL • Hadoop • Spark • Data Warehousing • Data Processing
-
+<p>
+  <a href="https://www.linkedin.com/in/viren-mudigonda/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="www.linkedin.com/in/viren-mudigonda" height="32"></picture></a>
+  <a href="https://github.com/virubot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@virubot" height="32"></picture></a>
+  <a href="https://github.com/virubot/ResearchPaper_Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=ResearchPaper_Agent&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=ResearchPaper_Agent&amp;mode=light" alt="ResearchPaper_Agent" height="32"></picture></a>
+  <a href="https://github.com/virubot?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=virubot&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=virubot&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=virubot&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## > FEATURED PROJECTS
+<p>
+  <a href="https://github.com/virubot/ResearchPaper_Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=0&amp;r=ResearchPaper_Agent&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=0&amp;r=ResearchPaper_Agent&amp;mode=light" alt="ResearchPaper_Agent" width="49%"></picture></a>&nbsp;<a href="https://github.com/virubot/Code-Crafters"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=1&amp;r=Code-Crafters&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=1&amp;r=Code-Crafters&amp;mode=light" alt="Code-Crafters" width="49%"></picture></a>
+</p>
 
-<table>
-<tr>
-<td width="50%">
+<p>
+  <a href="https://github.com/virubot/Prototype_of_ClgChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=2&amp;r=Prototype_of_ClgChatBot&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=2&amp;r=Prototype_of_ClgChatBot&amp;mode=light" alt="Prototype_of_ClgChatBot" width="49%"></picture></a>&nbsp;<a href="https://github.com/virubot/apcoer-lost-found-portal-byRuntimeterror"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=3&amp;r=apcoer-lost-found-portal-byRuntimeterror&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=virubot&amp;skin=blueprint-cad&amp;i=3&amp;r=apcoer-lost-found-portal-byRuntimeterror&amp;mode=light" alt="apcoer-lost-found-portal-byRuntimeterror" width="49%"></picture></a>
+</p>
 
-### 🧠 NeuroScan AI
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=virubot&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=virubot&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-Alzheimer's MRI analysis using deep learning, 3D CNN and explainable AI.
+<p>
+  <a href="https://github.com/virubot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=virubot&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=virubot&amp;skin=blueprint-cad&amp;mode=light" alt="virubot's contribution space shooter" width="100%"></picture></a>
+</p>
 
-</td>
-<td width="50%">
-
-### ❤️ IoT ECG Monitoring
-
-IoT-based ECG monitoring and heart signal tracking system.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🏥 Hospital Management
-
-Hospital management application with database integration.
-
-<a href="https://github.com/virubot/Hospital_Management_System">View Project →</a>
-
-</td>
-<td width="50%">
-
-### 📦 Inventory Management
-
-Inventory tracking and stock management system.
-
-<a href="https://github.com/virubot/Inventory-Management-System">View Project →</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## > GITHUB STATISTICS
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=virubot&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virubot&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
-
-<br/><br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=virubot&theme=chartreuse-dark&hide_border=true&background=0D1117"/>
-
-</div>
-
----
-
-## > CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=virubot&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-### > THANKS FOR VISITING MY PROFILE
-
-**Keep Learning. Keep Building. Keep Growing.**
-
-<img src="https://komarev.com/ghpvc/?username=virubot&label=PROFILE+VIEWS&color=39d353&style=flat-square"/>
-
-</div>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=virubot">GitSkins</a></sub>
