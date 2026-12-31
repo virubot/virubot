@@ -1,116 +1,83 @@
 
-<!-- ======================================= -->
-<!--          VIRUBOT - PROFILE README       -->
-<!-- ======================================= -->
-
 <div align="center">
 
-<!-- PIXEL STUDIO HERO -->
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/pixel-room?username=virubot&mode=light&v=2026-11-11"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/pixel-room?username=virubot&mode=dark&v=2026-11-11"
-    width="100%"
-    alt="Virendra's Pixel Studio"
-  />
-</picture>
+<!-- HEADER -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Virendra+Mudigonda;Python+Developer+%7C+AI+%26+Data+Engineering;Building+Ideas+Into+Reality" />
 
-<sub>
-  The monitor scrolls my latest commits; the shelf holds a book for each language I write.
-</sub>
+<br/>
 
-<br/><br/>
-
-<a href="https://github.com/virubot">GitHub</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/viren-mudigonda/">LinkedIn</a>
+<a href="https://github.com/virubot">
+  <img src="https://img.shields.io/badge/GitHub-virubot-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/viren-mudigonda/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
 </div>
 
-<!-- ABOUT SECTION -->
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/studio-about?username=virubot&mode=light&v=2026-11-11"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/studio-about?username=virubot&mode=dark&v=2026-11-11"
-    width="100%"
-    alt="About Virendra"
-  />
-</picture>
+---
+
+<!-- ABOUT -->
+
+## > ABOUT ME
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Virendra Mudigonda"
+        self.role = "IT Engineering Student"
+        self.languages = ["Python", "Java", "C", "C++"]
+        self.interests = [
+            "Data Engineering",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Generative AI"
+        ]
+        self.currently_learning = ["SQL", "Apache Spark", "AWS"]
+
+    def say_hi(self):
+        print("Thanks for visiting my profile!")
+
+me = Developer()
+me.say_hi()
+```
 
 ---
 
-<!-- INTRODUCTION -->
+## > TECH STACK
 
-<h2>👨‍💻 About Me</h2>
+<p align="center">
 
-- 🎓 Information Technology Engineering Student
-- 💻 Interested in Data Engineering and AI/ML
-- 🌱 Currently learning Python, SQL, Apache Spark and AWS
-- 🔭 Building projects involving data, AI and automation
-- 🎯 Goal: Become a skilled Data Engineer
-- ⚡ I enjoy building things and learning new technologies.
-
----
-
-<!-- TECH STACK -->
-
-<h2>🛠️ Tech Stack</h2>
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,mongodb,git,github,aws,docker,vscode&perline=7" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,mongodb,git,github,aws,docker&perline=5"/>
 
 </p>
 
-**Data Engineering:** SQL · ETL · Hadoop · Spark · Data Warehousing
+<p align="center">
 
-**Libraries:** Pandas · NumPy · Scikit-learn
+**Data Engineering**
 
----
+ETL • SQL • Hadoop • Spark • Data Warehousing • Data Processing
 
-<!-- GITHUB STATISTICS -->
-
-<h2>📊 GitHub Statistics</h2>
-
-<div align="center">
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=virubot&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=virubot&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%"
-src="https://streak-stats.demolab.com?user=virubot&theme=tokyonight&hide_border=true" />
-
-</div>
+</p>
 
 ---
 
-<!-- PROJECTS -->
-
-<h2>🚀 Featured Projects</h2>
+## > FEATURED PROJECTS
 
 <table>
 <tr>
 <td width="50%">
 
 ### 🧠 NeuroScan AI
-AI-powered Alzheimer's disease analysis using MRI scans and deep learning.
+
+Alzheimer's MRI analysis using deep learning, 3D CNN and explainable AI.
 
 </td>
 <td width="50%">
 
 ### ❤️ IoT ECG Monitoring
-An IoT-based ECG monitoring system for tracking heart signals.
+
+IoT-based ECG monitoring and heart signal tracking system.
 
 </td>
 </tr>
@@ -118,14 +85,20 @@ An IoT-based ECG monitoring system for tracking heart signals.
 <tr>
 <td width="50%">
 
-### 🏥 Hospital Management System
-A database-driven hospital management application.
+### 🏥 Hospital Management
+
+Hospital management application with database integration.
+
+<a href="https://github.com/virubot/Hospital_Management_System">View Project →</a>
 
 </td>
 <td width="50%">
 
 ### 📦 Inventory Management
-An application for managing inventory and stock operations.
+
+Inventory tracking and stock management system.
+
+<a href="https://github.com/virubot/Inventory-Management-System">View Project →</a>
 
 </td>
 </tr>
@@ -133,37 +106,38 @@ An application for managing inventory and stock operations.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-<h2>📈 Contribution Activity</h2>
+## > GITHUB STATISTICS
 
 <div align="center">
 
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=virubot&theme=tokyo-night&hide_border=true&area=true"
-width="100%"
-/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=virubot&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=virubot&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=virubot&theme=chartreuse-dark&hide_border=true&background=0D1117"/>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
+## > CONTRIBUTION GRAPH
 
 <div align="center">
 
-### 💬 Let's Connect!
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=virubot&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true"/>
 
-<a href="https://github.com/virubot">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+</div>
 
-<a href="https://www.linkedin.com/in/viren-mudigonda/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+---
 
-<br/><br/>
+<div align="center">
 
-*Thanks for visiting my profile! Happy Coding 💚*
+### > THANKS FOR VISITING MY PROFILE
+
+**Keep Learning. Keep Building. Keep Growing.**
+
+<img src="https://komarev.com/ghpvc/?username=virubot&label=PROFILE+VIEWS&color=39d353&style=flat-square"/>
 
 </div>
