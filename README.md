@@ -1,36 +1,169 @@
-👨‍💻 About Me
 
-I’m a developer focused on building practical, high-impact solutions using AI and modern web technologies. I don’t just write code—I aim to create systems that are efficient, scalable, and meaningful in real-world use.
+<!-- ======================================= -->
+<!--          VIRUBOT - PROFILE README       -->
+<!-- ======================================= -->
 
-I’m continuously improving my skills in Artificial Intelligence, Machine Learning, and Backend Development. I enjoy breaking down complex challenges and turning them into clean, reliable implementations.
+<div align="center">
+
+<!-- PIXEL STUDIO HERO -->
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/pixel-room?username=virubot&mode=light&v=2026-11-11"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/pixel-room?username=virubot&mode=dark&v=2026-11-11"
+    width="100%"
+    alt="Virendra's Pixel Studio"
+  />
+</picture>
+
+<sub>
+  The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+</sub>
+
+<br/><br/>
+
+<a href="https://github.com/virubot">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/viren-mudigonda/">LinkedIn</a>
+
+</div>
+
+<!-- ABOUT SECTION -->
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/studio-about?username=virubot&mode=light&v=2026-11-11"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/studio-about?username=virubot&mode=dark&v=2026-11-11"
+    width="100%"
+    alt="About Virendra"
+  />
+</picture>
 
 ---
 
-🚀 What I’m Working On
+<!-- INTRODUCTION -->
 
-- AI-driven and web-based applications
-- Backend systems designed for scalability
-- Projects that solve real-world problems
+<h2>👨‍💻 About Me</h2>
 
----
-
-🌱 Currently Learning
-
-- Artificial Intelligence & GenAI
-- Machine Learning concepts and optimization
-- Backend architecture and scalable systems
-- Databases 
+- 🎓 Information Technology Engineering Student
+- 💻 Interested in Data Engineering and AI/ML
+- 🌱 Currently learning Python, SQL, Apache Spark and AWS
+- 🔭 Building projects involving data, AI and automation
+- 🎯 Goal: Become a skilled Data Engineer
+- ⚡ I enjoy building things and learning new technologies.
 
 ---
 
-🤝 Open to Collaborate
+<!-- TECH STACK -->
 
-I’m open to working on open-source and innovative tech projects where I can contribute, learn, and build alongside passionate developers.
+<h2>🛠️ Tech Stack</h2>
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql,mongodb,git,github,aws,docker,vscode&perline=7" />
+
+</p>
+
+**Data Engineering:** SQL · ETL · Hadoop · Spark · Data Warehousing
+
+**Libraries:** Pandas · NumPy · Scikit-learn
 
 ---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/viren-mudigonda) 
+<!-- GITHUB STATISTICS -->
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<h2>📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=virubot&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=virubot&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%"
+src="https://streak-stats.demolab.com?user=virubot&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<!-- PROJECTS -->
+
+<h2>🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧠 NeuroScan AI
+AI-powered Alzheimer's disease analysis using MRI scans and deep learning.
+
+</td>
+<td width="50%">
+
+### ❤️ IoT ECG Monitoring
+An IoT-based ECG monitoring system for tracking heart signals.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🏥 Hospital Management System
+A database-driven hospital management application.
+
+</td>
+<td width="50%">
+
+### 📦 Inventory Management
+An application for managing inventory and stock operations.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- CONTRIBUTION GRAPH -->
+
+<h2>📈 Contribution Activity</h2>
+
+<div align="center">
+
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=virubot&theme=tokyo-night&hide_border=true&area=true"
+width="100%"
+/>
+
+</div>
+
+---
+
+<!-- FOOTER -->
+
+<div align="center">
+
+### 💬 Let's Connect!
+
+<a href="https://github.com/virubot">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/viren-mudigonda/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+*Thanks for visiting my profile! Happy Coding 💚*
+
+</div>
